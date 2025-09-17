@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/alumni-connect-prototype/static/css/main.c39828dc.css",
+    "main.js": "/alumni-connect-prototype/static/js/main.f387ce37.js",
+    "index.html": "/alumni-connect-prototype/index.html",
+    "main.c39828dc.css.map": "/alumni-connect-prototype/static/css/main.c39828dc.css.map",
+    "main.f387ce37.js.map": "/alumni-connect-prototype/static/js/main.f387ce37.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c39828dc.css",
+    "static/js/main.f387ce37.js"
+  ]
+}
